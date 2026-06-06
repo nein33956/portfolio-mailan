@@ -61,7 +61,14 @@ export const projects: Project[] = [
     ],
     tools: ["Windows", "File Explorer"],
     lmsUrl: "",
-    submission: null,
+    submission: {
+      fileName: "tuan1_nguyendiepmailan.docx",
+      submittedAt: "25/05/2026",
+      status: "Đã nộp",
+      fileUrl: "https://cdnlms.vnu.edu.vn/dhqg.file.api/uploads/lms/document/22100531/20260525/tmpztqdy3_tuan1_nguyendiepmailan.docx",
+    },
+    requirementImg: "/img/bai1-yeucau.jpg",
+    proofImgs: ["/img/bai1-mc1.jpg"],
     aiNote:
       "Bài tập thực hành thao tác trực tiếp trên hệ điều hành Windows, không sử dụng công cụ AI. Toàn bộ ảnh minh hoạ trong bài nộp do chính tôi chụp màn hình trong quá trình thực hiện.",
     lesson:
@@ -87,7 +94,14 @@ export const projects: Project[] = [
     ],
     tools: ["Gemini", "NotebookLM", "ChatGPT"],
     lmsUrl: "",
-    submission: null,
+    submission: {
+      fileName: "tuan02_timkiem_nguyendiepmailan.docx",
+      submittedAt: "06/06/2026",
+      status: "Đã nộp",
+      fileUrl: "https://cdnlms.vnu.edu.vn/dhqg.file.api/uploads/lms/document/22100531/20260606/tmpkusda1_tuan02_timkiem_nguyendiepmailan.docx",
+    },
+    requirementImg: "/img/bai2-yeucau.jpg",
+    proofImgs: ["/img/bai2-mc1.jpg"],
     aiNote:
       "Toàn bộ tài liệu tham khảo được trích dẫn theo định dạng Harvard. Việc đánh giá và xếp hạng độ tin cậy của từng nguồn do tôi tự thực hiện dựa trên các tiêu chí học thuật.",
     lesson:
@@ -113,7 +127,14 @@ export const projects: Project[] = [
     ],
     tools: ["ChatGPT", "Prompt Engineering", "Few-shot / Chain-of-thought"],
     lmsUrl: "",
-    submission: null,
+    submission: {
+      fileName: "tuan-3_nguyen-diep-mai-lan.docx",
+      submittedAt: "05/06/2026",
+      status: "Đã nộp",
+      fileUrl: "https://cdnlms.vnu.edu.vn/dhqg.file.api/uploads/lms/document/22100531/20260605/tmpkbrzdl_tuan-3_nguyen-diep-mai-lan.docx",
+    },
+    requirementImg: "/img/bai3-yeucau.jpg",
+    proofImgs: ["/img/bai3-mc1.jpg"],
     aiNote:
       "Bài tập có sử dụng công cụ AI (ChatGPT) để thử nghiệm và so sánh các phiên bản prompt. Toàn bộ prompt, kết quả AI và phần phân tích đều được trình bày minh bạch trong báo cáo.",
     lesson:
@@ -138,7 +159,14 @@ export const projects: Project[] = [
     ],
     tools: ["CapCut Pro", "Notion", "Gemini"],
     lmsUrl: "",
-    submission: null,
+    submission: {
+      fileName: "bao-cao_-su-dung-cong-cu-cong-tac-truc-tuyen-trong-du-an-nhom.pdf",
+      submittedAt: "20/04/2026",
+      status: "Đã nộp",
+      fileUrl: "https://cdnlms.vnu.edu.vn/dhqg.file.api/uploads/lms/document/22100531/20260420/tmpeqxr8c_bao-cao_-su-dung-cong-cu-cong-tac-truc-tuyen-trong-du-an-nhom.pdf",
+    },
+    requirementImg: "/img/bai4-yeucau.jpg",
+    proofImgs: ["/img/bai4-mc1.jpg"],
     aiNote:
       "Báo cáo phản ánh trải nghiệm hợp tác thực tế của cá nhân; minh chứng (ảnh chụp màn hình) thể hiện rõ tài khoản và phần đóng góp của tôi trong dự án nhóm.",
     lesson:
@@ -164,7 +192,14 @@ export const projects: Project[] = [
     ],
     tools: ["NotebookLM", "Gemini", "ChatGPT"],
     lmsUrl: "",
-    submission: null,
+    submission: {
+      fileName: "tuan05_nguyendiepmailan.docx",
+      submittedAt: "06/06/2026",
+      status: "Đã nộp",
+      fileUrl: "https://cdnlms.vnu.edu.vn/dhqg.file.api/uploads/lms/document/22100531/20260606/tmpelcts7_tuan05_nguyendiepmailan.docx",
+    },
+    requirementImg: "/img/bai5-yeucau.jpg",
+    proofImgs: ["/img/bai5-mc1.jpg"],
     aiNote:
       "Bài tập sử dụng nhiều công cụ AI tạo sinh (văn bản, hình ảnh, thiết kế). Toàn bộ prompt, đầu ra AI và phần chỉnh sửa/đóng góp cá nhân đều được ghi lại minh bạch; bài có phần phân tích riêng về các vấn đề đạo đức khi sử dụng AI.",
     lesson:
@@ -190,7 +225,14 @@ export const projects: Project[] = [
     ],
     tools: ["ChatGPT", "Canva (infographic)", "Trích dẫn học thuật"],
     lmsUrl: "",
-    submission: null,
+    submission: {
+      fileName: "tuan-6_-nguyen-diep-mai-lan.docx",
+      submittedAt: "05/06/2026",
+      status: "Đã nộp",
+      fileUrl: "https://cdnlms.vnu.edu.vn/dhqg.file.api/uploads/lms/document/22100531/20260605/tmpglrowj_tuan-6_-nguyen-diep-mai-lan.docx",
+    },
+    requirementImg: "/img/bai6-yeucau.jpg",
+    proofImgs: ["/img/bai6-mc1.jpg"],
     aiNote:
       "Bài tập trực tiếp về sử dụng AI có trách nhiệm: mọi prompt và đầu ra AI đều được ghi lại và trích dẫn minh bạch. Bài có bộ nguyên tắc cá nhân và phân tích ranh giới giữa hỗ trợ hợp lý và gian lận học thuật.",
     lesson:
