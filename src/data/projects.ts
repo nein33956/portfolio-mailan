@@ -27,7 +27,7 @@ export type Project = {
 
 export const SITE = {
   fullName: "Nguyễn Diệp Mai Lan",
-  major: "Ngành Y Khoa",
+  major: "Ngành Dược học",
   school: "ĐH Y Dược - Đại học Quốc gia Hà Nội",
   year: "2026",
   email: "[email@cua.ban]",
@@ -72,7 +72,7 @@ export const projects: Project[] = [
     aiNote:
       "Bài tập thực hành thao tác trực tiếp trên hệ điều hành Windows, không sử dụng công cụ AI. Toàn bộ ảnh minh hoạ trong bài nộp do chính tôi chụp màn hình trong quá trình thực hiện.",
     lesson:
-      "Thành thạo các thao tác quản lý tệp/thư mục là nền tảng để tổ chức tài liệu học tập y khoa một cách khoa học, tránh thất lạc dữ liệu và làm việc hiệu quả hơn.",
+      "Thành thạo các thao tác quản lý tệp/thư mục là nền tảng để tổ chức tài liệu học tập dược học một cách khoa học, tránh thất lạc dữ liệu và làm việc hiệu quả hơn.",
   },
   {
     id: 2,
@@ -85,7 +85,7 @@ export const projects: Project[] = [
     objective:
       "Phát triển kỹ năng tìm kiếm và đánh giá thông tin học thuật từ các nguồn đáng tin cậy.",
     steps: [
-      "Chọn một chủ đề liên quan đến ngành học (Y Khoa).",
+      "Chọn một chủ đề liên quan đến ngành học (Dược học).",
       "Tìm kiếm thông tin từ nhiều nguồn: CSDL học thuật (Google Scholar, Microsoft Academic, thư viện trường), tạp chí khoa học chuyên ngành, sách chuyên khảo và các nguồn mở trên internet.",
       "Thu thập ít nhất 10 tài liệu tham khảo liên quan đến chủ đề (gồm ít nhất 5 bài báo khoa học).",
       "Đánh giá độ tin cậy mỗi nguồn theo tiêu chí: tác giả, cơ quan xuất bản, phương pháp nghiên cứu, trích dẫn, tính cập nhật.",
@@ -105,7 +105,7 @@ export const projects: Project[] = [
     aiNote:
       "Toàn bộ tài liệu tham khảo được trích dẫn theo định dạng Harvard. Việc đánh giá và xếp hạng độ tin cậy của từng nguồn do tôi tự thực hiện dựa trên các tiêu chí học thuật.",
     lesson:
-      "Kỹ năng thẩm định nguồn giúp tôi chọn lọc thông tin y khoa chính xác, tránh tin sai lệch — yếu tố rất quan trọng khi học và hành nghề trong ngành Y.",
+      "Kỹ năng thẩm định nguồn giúp tôi chọn lọc thông tin dược học chính xác, tránh tin sai lệch — yếu tố rất quan trọng khi học và hành nghề trong ngành Dược.",
   },
   {
     id: 3,
@@ -138,7 +138,7 @@ export const projects: Project[] = [
     aiNote:
       "Bài tập có sử dụng công cụ AI (ChatGPT) để thử nghiệm và so sánh các phiên bản prompt. Toàn bộ prompt, kết quả AI và phần phân tích đều được trình bày minh bạch trong báo cáo.",
     lesson:
-      "Biết viết prompt tốt giúp tôi biến AI thành trợ lý học tập đắc lực — tóm tắt tài liệu y khoa, giải thích khái niệm và ôn tập hiệu quả hơn.",
+      "Biết viết prompt tốt giúp tôi biến AI thành trợ lý học tập đắc lực — tóm tắt tài liệu dược học, giải thích khái niệm và ôn tập hiệu quả hơn.",
   },
   {
     id: 4,
@@ -203,7 +203,7 @@ export const projects: Project[] = [
     aiNote:
       "Bài tập sử dụng nhiều công cụ AI tạo sinh (văn bản, hình ảnh, thiết kế). Toàn bộ prompt, đầu ra AI và phần chỉnh sửa/đóng góp cá nhân đều được ghi lại minh bạch; bài có phần phân tích riêng về các vấn đề đạo đức khi sử dụng AI.",
     lesson:
-      "Tôi học được cách phối hợp AI với tư duy sáng tạo cá nhân để tạo nội dung số chất lượng — hữu ích cho truyền thông sức khoẻ và giáo dục y khoa.",
+      "Tôi học được cách phối hợp AI với tư duy sáng tạo cá nhân để tạo nội dung số chất lượng — hữu ích cho truyền thông sức khoẻ và giáo dục dược học.",
   },
   {
     id: 6,
@@ -236,6 +236,6 @@ export const projects: Project[] = [
     aiNote:
       "Bài tập trực tiếp về sử dụng AI có trách nhiệm: mọi prompt và đầu ra AI đều được ghi lại và trích dẫn minh bạch. Bài có bộ nguyên tắc cá nhân và phân tích ranh giới giữa hỗ trợ hợp lý và gian lận học thuật.",
     lesson:
-      "Hiểu rõ ranh giới đạo đức khi dùng AI giúp tôi vừa tận dụng công nghệ vừa giữ liêm chính — đặc biệt quan trọng trong ngành Y, nơi bảo mật dữ liệu bệnh nhân và tính chính xác là tối quan trọng.",
+      "Hiểu rõ ranh giới đạo đức khi dùng AI giúp tôi vừa tận dụng công nghệ vừa giữ liêm chính — đặc biệt quan trọng trong ngành Dược, nơi độ chính xác của thông tin thuốc và bảo mật dữ liệu là tối quan trọng.",
   },
 ];
